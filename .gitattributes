@@ -1,0 +1,17 @@
+* text=auto
+
+# Keep CAD binaries and images byte-for-byte
+*.SLDPRT binary
+*.SLDASM binary
+*.SLDDRW binary
+*.step -text
+*.stp -text
+*.png binary
+*.jpg binary
+*.jpeg binary
+
+# Documentation text
+*.md text eol=lf
+LICENSE text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
