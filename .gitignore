@@ -1,0 +1,14 @@
+# SolidWorks lock/temp files
+~$*
+*.SLDASM
+*.SLDDRW
+*.swp
+*.tmp
+*.bak
+*.log
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
